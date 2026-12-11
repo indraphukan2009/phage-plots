@@ -1,10 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""
-Created on Wed Nov  4 10:13:24 2026
 
-@author: saylorstrugar
-"""
 #READ_ME: edit line 33 with your path to the spreadsheet. Edit line 18-27 to adjust how the figure looks
 
 import pandas as pd
