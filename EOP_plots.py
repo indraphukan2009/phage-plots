@@ -1,10 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""
-Created on Wed Nov  4 09:56:44 2026
 
-@author: saylorstrugar
-"""
 #READ_ME: Edit line 18 for your file and 33 for the names of phages you want to plot# 
 
 import matplotlib.pyplot as plt
