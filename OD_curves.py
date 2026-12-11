@@ -1,10 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""
-Created on Wed Nov  4 09:59:26 2026
 
-@author: saylorstrugar
-"""
 #READ_ME: edit line 16 with your spreadsheet and check that column titles match names in this file
 
 import pandas as pd
