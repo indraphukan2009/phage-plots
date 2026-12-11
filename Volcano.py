@@ -1,10 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""
-Created on Wed Nov  4 10:15:49 2026
 
-@author: saylorstrugar
-"""
 #READ_ME: edit line 17 with your path to the spreadsheet.
 
 import numpy as np
